@@ -307,5 +307,10 @@ t('beta: aciertos por caso en los cuatro modos', ["caseRec('e:'", "caseRec('m:'"
   t('cuentas: save() avisa a la cuenta; «Borrar progreso», «Cargar una copia» y «Vaciar la lista» dejan su marca', /const save = \(\) => \{ accStamp\(\);[^\n]*accTouch\(\); \};/.test(UIJS) && (UIJS.match(/accReset\(\)/g) || []).length === 2 && /S\.repClear = new Date\(\)\.toISOString\(\)/.test(UIJS));
 }
 t('dominio propio (0.9.3): CNAME ecgenruta.es y la cuenta enlaza a svatrainer.es y ecgenruta.es', rd('CNAME').trim() === 'ecgenruta.es' && /url: 'https:\/\/svatrainer\.es\/'/.test(rd('src/cuenta.js')) && /url: 'https:\/\/ecgenruta\.es\/'/.test(rd('src/cuenta.js')) && !/github\.io/.test(rd('src/cuenta.js')));
+{ // 0.9.4: derechos de autor. El pie es común a todas las pantallas (inicio y «Aviso y privacidad» incluidas) y va al final, sin tapar nada
+  const TPLf = rd('src/template.html'), foot = (TPLf.match(/<footer>[\s\S]*?<\/footer>/) || [''])[0];
+  t('copyright (0.9.4): el pie lleva el aviso de derechos y el de uso docente', foot.includes('© 2026 David Rodríguez Pérez. Todos los derechos reservados.') && foot.includes('Herramienta de formación. No destinada al uso asistencial.') && !/®|marca registrada|registrad|patentad/i.test(foot));
+  t('copyright (0.9.4): LICENSE con todos los derechos reservados y README que lo enlaza al final', /^Copyright \(c\) 2026 David Rodríguez Pérez\. Todos los derechos reservados\.\n/.test(rd('LICENSE')) && /No se concede ninguna licencia/.test(rd('LICENSE')) && /© 2026 David Rodríguez Pérez\. Todos los derechos reservados\. Ver \[LICENSE\]\(LICENSE\)\.\s*$/.test(rd('README.md')));
+}
 console.log(`${pass} pruebas superadas, ${fail} fallidas`);
 process.exit(fail ? 1 : 0);
