@@ -189,6 +189,7 @@ const tp = IM.find((m) => (m.sec || []).length);
 t('fase 5: corrección (correcta = ok, hallazgo secundario = parcial, otra = mal)', gradeImg(tp, tp.c) === 'ok' && gradeImg(tp, tp.sec[0]) === 'partial' && gradeImg(tp, IC[tp.c].conf.find((c) => !(tp.sec || []).includes(c))) === 'bad');
 const hp = IM.find((m) => (m.parcial || []).length);
 t('fase 5: lectura parcial defendible (se ofrece y puntúa como parcial)', !hp || (gradeImg(hp, hp.parcial[0]) === 'partial' && imgOptions(hp, IC, rng(3)).includes(hp.parcial[0])));
+t('licencias limpias (0.9.5): ninguna imagen de la ECG Library de Dean Jenkins, de StatPearls, de askdrwiki ni de LITFL, y fuera las 5 retiradas', IM.every((m) => !/Dean Jenkins|StatPearls|askdrwiki|litfl|lifeinthefastlane/i.test([m.autor, m.origen || '', m.page].join(' '))) && !IM.some((m) => ['hiperk_1', 'hipotermia_1', 'dewinter_1', 'sgarbossa_1', 'iam_post_1'].includes(m.id)));
 t('fase 5: dosis con unidades seguras (mcg, unidades; nunca µg ni UI)', Object.values(IC).every((c) => !/µg|\bUI\b/.test(c.sva + c.trampa)));
 
 // 14. Fase 6: periparada en el modo monitor
