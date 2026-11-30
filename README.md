@@ -10,6 +10,7 @@ Funciona en el ordenador, la tablet o el móvil, sin instalar nada; y si se aña
 
 ## Qué hay
 
+- **Derechos de autor (0.9.4, 30/11/2026)**: aviso «© 2026 David Rodríguez Pérez. Todos los derechos reservados.» y «Herramienta de formación. No destinada al uso asistencial.» al pie de todas las pantallas, y archivo [LICENSE](LICENSE). Las fuentes de terceros conservan su licencia y su atribución.
 - **Dominio propio (0.9.3)**: https://ecgenruta.es/; la cuenta enlaza a svatrainer.es y ecgenruta.es (se entra una vez en cada app).
 - **Cuentas de beta tester (0.9.2, 16/11/2026)**: botón «Entrar» en la cabecera. Opcional y solo por invitación: con cuenta, los aciertos por diagnóstico y por caso, los fallos para repasar y los reportes se guardan en la nube (Firebase, datos en Madrid) y se ven en cualquier dispositivo. Es la misma cuenta que en SVA Trainer. Cada dispositivo sube su parte de los contadores y el total es la suma, así nada se cuenta dos veces. El administrador invita desde «Administración», ve el progreso de cada tester y descarga todos los reportes en CSV. Sin cuenta, todo funciona como antes y no sale nada del dispositivo. Detalle en «Cuentas» más abajo.
 - **Beta y distribución (14/11/2026)**: botón «Este caso no me convence» en la explicación de los cuatro modos (motivo + comentario, se guarda en el dispositivo y se envía por WhatsApp o correo con la hoja de compartir); aciertos por caso; copia del progreso en un archivo JSON (enviar a quien coordina la beta, o pasar a otro dispositivo) con importación validada; página de aviso docente y privacidad, y aviso la primera vez. App instalable (manifiesto, iconos) que funciona sin conexión: `sw.js` guarda la app, el banco de oclusiones y las imágenes (unos 15 MB) con la huella del contenido y avisa cuando hay versión nueva. No se activa dentro de un iframe (artefacto de Claude).
@@ -65,3 +66,5 @@ Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset 
 - Al cerrar sesión, el dispositivo vuelve a empezar: el progreso queda en la cuenta. Al enlazar un dispositivo con progreso previo sin cuenta, ese progreso se suma a la cuenta.
 - La clave web de Firebase (`apiKey` en `src/cuenta.js`) es pública por diseño. La seguridad la dan las reglas.
 
+
+© 2026 David Rodríguez Pérez. Todos los derechos reservados. Ver [LICENSE](LICENSE).
