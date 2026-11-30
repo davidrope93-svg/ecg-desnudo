@@ -1,7 +1,7 @@
 /* Interfaz: papel milimetrado, compás, práctica, examen, atlas y progreso. */
 (() => {
 'use strict';
-const APP_VERSION = '0.9.4 beta', BUILD = '__BUILD__'; // BUILD lo pone build.py: huella del contenido, la misma que la caché sin conexión
+const APP_VERSION = '0.9.5 beta', BUILD = '__BUILD__'; // BUILD lo pone build.py: huella del contenido, la misma que la caché sin conexión
 const KEY = 'ecgdesnudo.v1'; // nombre antiguo del proyecto: se mantiene para no perder el progreso guardado
 const app = document.getElementById('app');
 const h = (tag, a, ...kids) => {
@@ -444,7 +444,7 @@ function home() {
       h('button', { class: 'mode primary', onclick: () => practice(false) }, h('b', {}, 'Práctica'), h('span', { class: 'muted' }, 'Un ECG tras otro, con la explicación al responder. Insiste en lo que más fallas.')),
       h('button', { class: 'mode', onclick: monitorPractice }, h('b', {}, 'Monitor'), h('span', { class: 'muted' }, 'Parada y periparada en tira de monitor real: FV, TV, TSV, FA rápida, bloqueos y más. Ritmo y conducta según el ERC 2025.')),
       h('button', { class: 'mode', onclick: occPractice }, h('b', {}, 'Oclusión coronaria'), h('span', { class: 'muted' }, 'ECG reales con el balón ocluyendo DA, CD o Cx. ¿Hay oclusión? ¿Qué arteria?')),
-      h('button', { class: 'mode', onclick: imgPractice }, h('b', {}, 'Imagen · casos clásicos'), h('span', { class: 'muted' }, 'ECG reales en papel: hiperpotasemia, Wellens, de Winter, pericarditis, TEP… Lo que no hay en señal.')),
+      h('button', { class: 'mode', onclick: imgPractice }, h('b', {}, 'Imagen · casos clásicos'), h('span', { class: 'muted' }, 'ECG reales en papel: hiperpotasemia, Wellens, pericarditis, taponamiento, TEP… Lo que no hay en señal.')),
       h('button', { class: 'mode', onclick: exam }, h('b', {}, 'Examen · 10 ECG'), h('span', { class: 'muted' }, 'Sin pistas ni corrección hasta el final. Nota y tiempo.')),
       h('button', { class: 'mode', onclick: atlas }, h('b', {}, 'Atlas'), h('span', { class: 'muted' }, 'Cada diagnóstico con sus criterios, trampas y todos sus ejemplos.'))),
     h('div', { class: 'sec-title' }, 'Ajustes'),

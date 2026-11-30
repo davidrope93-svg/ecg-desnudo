@@ -72,7 +72,7 @@ Leyenda: ✅ ya en la v0.1 · 🟢 señal real con etiqueta fiable · 🟡 seña
 | Descenso del ST / SCASEST | ✅ PTB-XL | 8 |
 | Necrosis antigua | ✅ PTB-XL; 🟢 SPH | 8 · 236 |
 | Repolarización precoz (imitador) | 🟢 Chapman/Ningbo, SPH | 366 · 32 |
-| Wellens, de Winter, Sgarbossa, IAM posterior | ✅ 🖼️ Commons | 3 · 1 · 1 · 1 |
+| Wellens, de Winter, Sgarbossa, IAM posterior | ✅ 🖼️ Commons (Wellens); de Winter, Sgarbossa e IAM posterior retirados en la 0.9.5 por licencia dudosa: buscar imagen de trabajo propio en Commons (IAM posterior: o señal de PTB-XL) | 3 · 0 · 0 · 0 |
 | IAM de VD con V4R | 🖼️ Commons (pendiente: imagen con V4R identificable) | — |
 
 ### Otros, metabólico y tóxico
@@ -98,7 +98,7 @@ Leyenda: ✅ ya en la v0.1 · 🟢 señal real con etiqueta fiable · 🟡 seña
 
 ## Huecos que no cubre ninguna base abierta con señal
 
-Hiperpotasemia, hipotermia, intoxicación por tricíclicos, Wellens, de Winter y fallos de marcapasos solo existen como imágenes. Cubiertos en la fase 5 con imágenes de Wikimedia Commons de licencia libre (sin NC); el resto, con el banco propio de ECG de extrahospitalaria anonimizados.
+Hiperpotasemia, hipotermia, intoxicación por tricíclicos, Wellens, de Winter y fallos de marcapasos solo existen como imágenes. Cubiertos en la fase 5 con imágenes de Wikimedia Commons de licencia libre (sin NC); hipotermia y de Winter retirados en la 0.9.5 (licencia dudosa) hasta encontrar sustitutas de trabajo propio; el resto, con el banco propio de ECG de extrahospitalaria anonimizados.
 
 ## Orden de integración propuesto
 

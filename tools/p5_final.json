@@ -1,14 +1,5 @@
 [
  {
-  "id": "hiperk_1",
-  "c": "hiperk",
-  "src": "118 (CardioNetworks ECGpedia).jpg",
-  "autor": "Michael Rosengarten (McGill University), vía CardioNetworks/ECGpedia",
-  "origen": "procede de la ECG Library de Dean Jenkins, con permiso",
-  "nota": "Sin P visibles, QRS ancho y abigarrado y T altas y picudas en las precordiales: hiperpotasemia grave, a un paso de la onda sinusoidal. K+ 9,6 mmol/L según la fuente.",
-  "ctx": "Varón de 58 años en hemodiálisis, con debilidad intensa tras un fin de semana fuera de casa."
- },
- {
   "id": "hiperk_2",
   "c": "hiperk",
   "src": "HyperK7.6.jpg",
@@ -36,16 +27,6 @@
   "src": "Hypokalemia (CardioNetworks ECGpedia).jpg",
   "autor": "CardioNetworks/ECGpedia (Drj)",
   "nota": "T aplanadas seguidas de ondas U prominentes, mejor visibles en V2–V4."
- },
- {
-  "id": "hipotermia_1",
-  "c": "hipotermia",
-  "src": "HypothermiaECG.jpg",
-  "autor": "askdrwiki.com (subida por WikiSysop)",
-  "nota": "Bradicardia con onda J de Osborn: joroba positiva al final del QRS, muy visible en las precordiales.",
-  "sec": [
-   "bradi"
-  ]
  },
  {
   "id": "wellens_1",
@@ -79,14 +60,6 @@
   "q": false,
   "parLabel": "Ver el ECG del mismo paciente con dolor",
   "nota": "Mismo paciente con dolor: las T de las precordiales se pseudonormalizan y el ECG parece casi normal."
- },
- {
-  "id": "dewinter_1",
-  "c": "dewinter",
-  "src": "DeWinterECG.jpg",
-  "autor": "EM Vilela, MD",
-  "origen": "figura publicada en StatPearls (NBK557573)",
-  "nota": "Descenso del ST ascendente en las precordiales que continúa en T altas y simétricas, sin elevación del ST en V1–V6."
  },
  {
   "id": "pericarditis_1",
@@ -147,27 +120,6 @@
   "sec": [
    "taqui"
   ]
- },
- {
-  "id": "sgarbossa_1",
-  "c": "sgarbossa",
-  "src": "E319 (CardioNetworks ECGpedia).jpg",
-  "autor": "Michael Rosengarten (McGill University), vía CardioNetworks/ECGpedia",
-  "origen": "procede de la ECG Library de Dean Jenkins, con permiso; copia descargada de ECGpedia",
-  "nota": "Bloqueo de rama izquierda con cambios del ST que siguen la dirección del QRS (concordantes), signo de IAM agudo según la fuente.",
-  "ctx": "Varón de 79 años con 5 horas de dolor torácico.",
-  "sec": [
-   "bri"
-  ]
- },
- {
-  "id": "iam_post_1",
-  "c": "iam_post",
-  "src": "E310 (CardioNetworks ECGpedia).jpg",
-  "autor": "Michael Rosengarten (McGill University), vía CardioNetworks/ECGpedia",
-  "origen": "procede de la ECG Library de Dean Jenkins, con permiso; copia descargada de ECGpedia",
-  "nota": "Descenso del ST horizontal en V1–V3 con T positivas y R altas en V2–V3: IAM posterior agudo, según la fuente.",
-  "ctx": "Mujer de 60 años con 3 horas de dolor torácico."
  },
  {
   "id": "dextrocardia_1",
